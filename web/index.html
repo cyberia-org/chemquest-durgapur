@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>⚗️ Chemquest — Chemistry Classes by Supratim Sir, Durgapur</title>
+  <meta name="description" content="Chemistry Classes by Supratim Sir for Boards, JEE Main &amp; Advanced, NEET UG (Chemquest) at IQ City, MC2 2B, Durgapur 713205. Pure Rust + WASM interactive syllabus planner." />
+  <meta property="og:title" content="Chemquest — Chemistry Classes by Supratim Sir" />
+  <meta property="og:description" content="IQ City, Medical college and Hospital, MC2 2B, Durgapur 713205 · Phone: 094340 08713 — Pure Rust + WASM interactive study planner." />
+  <meta property="og:image" content="https://cyberia-org.github.io/chemquest-durgapur/assets/classroom-960.jpg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="emblem" aria-hidden="true">⚗️</span>
+        <span>Chemquest Chemistry</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#tracks">Tracks</a>
+        <a href="#location">Location</a>
+        <a href="./cocomo.html">COCOMO</a>
+      </nav>
+      <span id="wasm-badge" class="wasm-badge" title="Runtime engine status">Loading WASM…</span>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <span class="handle-pill">Education Center · IQ City, Durgapur</span>
+        <h1 id="hero-title">Chemquest — Chemistry Classes by Supratim Sir</h1>
+        <p class="hero-sub">
+          <strong>Boards · JEE Main &amp; Advanced · NEET UG</strong> at IQ City, Medical college and Hospital, MC2 2B, Durgapur, West Bengal 713205 (<code>H89P+2P</code>) · Phone: <strong>094340 08713</strong>.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://maps.app.goo.gl/8ZhAqS4ZXF65EsmUA" target="_blank" rel="noopener noreferrer">
+            📍 Open in Google Maps
+          </a>
+          <a class="btn btn-secondary" href="tel:+919434008713">
+            📞 Call 094340 08713
+          </a>
+          <a class="btn btn-secondary" href="#tracks">
+            ⚗️ Explore Chemistry Tracks
+          </a>
+        </div>
+        <ul class="topic-pills" aria-label="Coaching highlights">
+          <li>🧪 Boards · JEE · NEET</li>
+          <li>📍 IQ City · MC2 2B</li>
+          <li>📮 Durgapur 713205</li>
+        </ul>
+      </div>
+      <figure class="hero-media">
+        <picture>
+          <img
+            id="hero-img"
+            src="assets/classroom-960.jpg"
+            srcset="assets/classroom-480.jpg 480w, assets/classroom-960.jpg 960w, assets/classroom-1200.jpg 1200w"
+            sizes="(max-width: 860px) 92vw, 440px"
+            alt="Supratim Sir teaching P-Block Elements and VSEPR geometry at Chemquest Chemistry Learning Centre in Durgapur"
+            width="1200"
+            height="1200"
+            decoding="async"
+            fetchpriority="high"
+          />
+        </picture>
+        <figcaption class="hero-caption">
+          <span>Chemquest · Classroom Session</span>
+          <span class="caption-loc">IQ City, Durgapur 713205</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section id="tracks" class="section" aria-labelledby="tracks-title">
+      <div class="section-head">
+        <div>
+          <h2 id="tracks-title">Chemistry Syllabus Tracks &amp; Study Plan</h2>
+          <p class="section-sub">Filter sample Boards, JEE, and NEET preparation modules powered by Pure Rust + WebAssembly.</p>
+        </div>
+        <div class="checklist-bar" aria-live="polite">
+          <span>Study Plan: <strong id="checklist-count">0</strong> modules</span>
+          <button id="clear-checklist" class="btn-mini" type="button">Clear</button>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div id="tabs" class="tabs" role="tablist" aria-label="Chemistry tracks"></div>
+        <label class="search-wrap" for="search">
+          <span class="sr-only">Search chemistry tracks</span>
+          <input id="search" type="search" placeholder="Search VSEPR, organic, NEET…" autocomplete="off" />
+        </label>
+      </div>
+
+      <div id="track-grid" class="track-grid" aria-live="polite"></div>
+      <p class="disclaimer">Note: Center name, category, address, Plus Code, phone, and classroom photo are from the verified Google Maps listing; syllabus cards above are sample study modules.</p>
+    </section>
+
+    <section id="location" class="section" aria-labelledby="location-title">
+      <div class="location-card">
+        <div>
+          <span class="location-kicker">Verified Google Maps Listing</span>
+          <h2 id="location-title">Visit Chemquest Chemistry</h2>
+          <p class="location-addr">IQ City, Medical college and Hospital, MC2 2B, Durgapur, West Bengal 713205 (H89P+2P) · Phone: <a href="tel:+919434008713">094340 08713</a></p>
+        </div>
+        <a class="btn btn-primary" href="https://maps.app.goo.gl/8ZhAqS4ZXF65EsmUA" target="_blank" rel="noopener noreferrer">
+          Get Directions →
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Chemquest — Chemistry Classes by Supratim Sir, Durgapur · Built with Pure Rust + WebAssembly by <a href="https://github.com/cyberia-org" target="_blank" rel="noopener noreferrer">cyberia-org</a>.</p>
+      <p>📊 <a href="./cocomo.html">COCOMO II.2000 Web Report</a> · <a href="https://github.com/cyberia-org/chemquest-durgapur/blob/main/docs/COCOMO-2000-REPORT.md" target="_blank" rel="noopener noreferrer">Markdown Report</a> · <a href="https://github.com/cyberia-org/chemquest-durgapur" target="_blank" rel="noopener noreferrer">Source on GitHub</a></p>
+    </div>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

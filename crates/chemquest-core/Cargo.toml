@@ -1,0 +1,6 @@
+[package]
+name = "chemquest-core"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Core chemistry tracks, study-plan checklist, and listing metadata for Chemquest Durgapur"
