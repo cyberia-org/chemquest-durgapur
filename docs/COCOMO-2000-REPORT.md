@@ -44,3 +44,36 @@
 | COCOMO II.2000 — Nominal | 0.880 | 2.55 | 388.3 | 4.94 | 0.52 | **$28,737** | **24,42,679** |
 | COCOMO II.2000 — Classical Calibrated | 0.880 | 1.21 | 183.4 | 3.90 | 0.31 | **$13,573** | **11,53,677** |
 | **COCOMO II.2000 — AI-Tools Calibrated** | **0.880** | **0.54** | **82.5** | **3.02** | **0.18** | **$6,104** | **5,18,825** |
+
+<!-- BEGIN_BRAIN_DATA_ADDENDUM -->
+
+---
+
+## Antigravity Brain Data & AI Session Telemetry (`COCOMO II.2000 AI-Tools Calibrated Addendum`)
+
+> Measured from `/home/userland/.gemini/antigravity-cli/brain` across **2** attributed AI session(s) and enriched via `gh` for `cyberia-org/chemquest-durgapur`.
+
+| Metric | Value |
+| :--- | ---: |
+| **GitHub Repository (`gh`)** | [`cyberia-org/chemquest-durgapur`](https://github.com/cyberia-org/chemquest-durgapur) (Public, `562 KB` on GitHub) |
+| **Primary Language (`gh`)** | `HTML` |
+| **Attributed AI Sessions** | **2** |
+| **Deduplicated Brain Data** | **0.73 MB** (`743.9 KB`) |
+| **Raw Brain On-Disk Footprint** | 0.94 MB (`959.3 KB`) |
+| **Estimated AI Tokens (`chars / 4`)** | **10,820** tokens |
+| **Recorded Tool Calls** | 0 |
+| **Brain Density (`KB / Code SLOC`)** | `0.88 KB/SLOC` (`12.8 tokens/SLOC`) |
+| **Brain-to-GitHub Repo Size Ratio** | `1.32x` |
+| **COCOMO II.2000 AI-Tools Calibrated Cost** | **$5,805** (`4,93,403 INR`, `0.52 PM`) |
+| **Brain-Weighted Pro LLM Allocation (0.85% share)** | **$3** (`256 INR`) |
+
+### Brain Data Category Breakdown (Deduplicated)
+
+| Brain Category | Size (KB) | Size (MB) | Share |
+| :--- | ---: | ---: | ---: |
+| Transcripts (`transcript_full.jsonl`) | 106.8 KB | 0.10 MB | 14.4% |
+| Steps, Tasks & Messages | 65.6 KB | 0.06 MB | 8.8% |
+| Scratch Scripts (`scratch/`) | 84.4 KB | 0.08 MB | 11.4% |
+| Artifacts & Media (`.md`, `.png`, `.jpg`) | 487.0 KB | 0.48 MB | 65.5% |
+
+<!-- END_BRAIN_DATA_ADDENDUM -->
