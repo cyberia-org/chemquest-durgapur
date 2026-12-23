@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>COCOMO II.2000 Report — ⚗️ Chemquest Chemistry</title>
+  <style>
+    :root { --bg:#0b0917; --card:#18142c; --border:rgba(34,211,238,0.26); --text:#f5f3ff; --muted:#cbd5e1; --accent:#22d3ee; --gold:#f59e0b; --hi:rgba(34,211,238,0.14); }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.55; }
+    .wrap { max-width:1060px; margin:0 auto; padding:2rem 1.25rem 3.5rem; }
+    a { color:var(--accent); text-decoration:none; } a:hover { text-decoration:underline; }
+    .nav { display:flex; flex-wrap:wrap; justify-content:space-between; gap:1rem; margin-bottom:1.5rem; font-size:.92rem; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:1.25rem; margin-bottom:1.25rem; }
+    h1 { margin:.2rem 0 .5rem; font-size:1.65rem; }
+    h2 { margin:1.6rem 0 .7rem; font-size:1.18rem; color:var(--accent); }
+    p.sub { color:var(--muted); margin:.25rem 0 1rem; }
+    .table-wrap { overflow-x:auto; -webkit-overflow-scrolling:touch; }
+    table { width:100%; border-collapse:collapse; font-size:.9rem; }
+    th, td { padding:.55rem .65rem; border-bottom:1px solid var(--border); text-align:left; }
+    th { color:var(--muted); font-weight:600; white-space:nowrap; }
+    .num { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+    tr.highlight { background:var(--hi); }
+    code { background:#251f45; padding:.12rem .35rem; border-radius:4px; font-size:.86em; color:var(--gold); }
+    @media (max-width:520px) { .wrap { padding:1.25rem .85rem 2.5rem; } .card { padding:.9rem; } table { font-size:.82rem; } th, td { padding:.45rem .5rem; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="nav">
+      <a href="./index.html">&larr; Back to ⚗️ Chemquest Chemistry</a>
+      <a href="https://github.com/cyberia-org/chemquest-durgapur/blob/main/docs/COCOMO-2000-REPORT.md" target="_blank" rel="noopener">View Markdown Report on GitHub &rarr;</a>
+    </div>
+
+    <div class="card">
+      <h1>COCOMO II.2000 &amp; COCOMO 81 Engineering Report</h1>
+      <p class="sub"><strong>Chemquest Chemistry</strong> (<code>cyberia-org/chemquest-durgapur</code>) &middot; Pure Rust + WebAssembly (GitHub Pages) &middot; Exchange rate: <code>85 INR = 1 USD</code></p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Executive Metric</th><th class="num">Code &amp; Configs Only</th><th class="num">All Tracked Text</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Codebase Size</strong></td><td class="num"><strong>848 SLOC</strong> (10 files)</td><td class="num"><strong>880 SLOC</strong> (13 files)</td></tr>
+            <tr><td><strong>COCOMO II.2000 &mdash; Nominal</strong></td><td class="num">2.45 PM &middot; 4.88 mo &middot; <strong>$27,590</strong> (23,45,177 INR)</td><td class="num">2.55 PM &middot; 4.94 mo &middot; <strong>$28,737</strong> (24,42,679 INR)</td></tr>
+            <tr><td><strong>COCOMO II.2000 &mdash; Classical Calibrated</strong></td><td class="num">1.16 PM &middot; 3.85 mo &middot; <strong>$13,031</strong> (11,07,627 INR)</td><td class="num">1.21 PM &middot; 3.90 mo &middot; <strong>$13,573</strong> (11,53,677 INR)</td></tr>
+            <tr class="highlight"><td><strong>COCOMO II.2000 &mdash; AI-Tools Calibrated</strong></td><td class="num">0.52 PM &middot; 2.98 mo &middot; <strong>$5,860</strong> (4,98,116 INR)</td><td class="num">0.54 PM &middot; 3.02 mo &middot; <strong>$6,104</strong> (5,18,825 INR)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <h2>1. Source Lines of Code (SLOC) Breakdown</h2>
+    <div class="card table-wrap">
+      <table>
+        <thead><tr><th>Component / Language</th><th class="num">Files</th><th class="num">SLOC</th></tr></thead>
+        <tbody>
+          <tr><td>Web Frontend (<code>web/index.html</code>, <code>web/styles.css</code>, <code>web/app.js</code>)</td><td class="num">3</td><td class="num"><strong>539</strong></td></tr>
+          <tr><td>Rust (<code>crates/chemquest-core</code>, <code>crates/chemquest-wasm</code>)</td><td class="num">2</td><td class="num"><strong>231</strong></td></tr>
+          <tr><td>Manifests &amp; CI/CD</td><td class="num">5</td><td class="num"><strong>78</strong></td></tr>
+          <tr><td>Markdown &amp; Metadata (<code>README.md</code>, <code>.gitignore</code>, <code>LICENSE</code>)</td><td class="num">3</td><td class="num"><strong>32</strong></td></tr>
+          <tr class="highlight"><td><strong>Code, Configs &amp; Build Subtotal</strong></td><td class="num"><strong>10</strong></td><td class="num"><strong>848</strong></td></tr>
+          <tr><td><strong>All Tracked Text Total</strong></td><td class="num"><strong>13</strong></td><td class="num"><strong>880</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>2. COCOMO II.2000 &amp; COCOMO 81 Estimates &mdash; Code &amp; Configs (K = 0.848 KSLOC)</h2>
+    <div class="card table-wrap">
+      <table>
+        <thead><tr><th>Model</th><th class="num">K</th><th class="num">Effort (PM)</th><th class="num">Hours (@152h)</th><th class="num">Schedule (mo)</th><th class="num">Team</th><th class="num">Cost (USD)</th><th class="num">Cost (INR)</th></tr></thead>
+        <tbody>
+          <tr><td>Basic COCOMO 81 &mdash; Organic</td><td class="num">0.848</td><td class="num">2.02</td><td class="num">306.8</td><td class="num">3.26</td><td class="num">0.62</td><td class="num"><strong>$22,708</strong></td><td class="num"><strong>19,30,182</strong></td></tr>
+          <tr><td>Basic COCOMO 81 &mdash; Semi-Detached</td><td class="num">0.848</td><td class="num">2.49</td><td class="num">379.1</td><td class="num">3.44</td><td class="num">0.72</td><td class="num"><strong>$28,059</strong></td><td class="num"><strong>23,85,042</strong></td></tr>
+          <tr><td>COCOMO II.2000 &mdash; Nominal</td><td class="num">0.848</td><td class="num">2.45</td><td class="num">372.8</td><td class="num">4.88</td><td class="num">0.50</td><td class="num"><strong>$27,590</strong></td><td class="num"><strong>23,45,177</strong></td></tr>
+          <tr><td>COCOMO II.2000 &mdash; Classical Calibrated</td><td class="num">0.848</td><td class="num">1.16</td><td class="num">176.1</td><td class="num">3.85</td><td class="num">0.30</td><td class="num"><strong>$13,031</strong></td><td class="num"><strong>11,07,627</strong></td></tr>
+          <tr class="highlight"><td>COCOMO II.2000 &mdash; AI-Tools Calibrated</td><td class="num">0.848</td><td class="num">0.52</td><td class="num">79.2</td><td class="num">2.98</td><td class="num">0.17</td><td class="num"><strong>$5,860</strong></td><td class="num"><strong>4,98,116</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>3. COCOMO II.2000 &amp; COCOMO 81 Estimates &mdash; All Tracked Text (K = 0.880 KSLOC)</h2>
+    <div class="card table-wrap">
+      <table>
+        <thead><tr><th>Model</th><th class="num">K</th><th class="num">Effort (PM)</th><th class="num">Hours (@152h)</th><th class="num">Schedule (mo)</th><th class="num">Team</th><th class="num">Cost (USD)</th><th class="num">Cost (INR)</th></tr></thead>
+        <tbody>
+          <tr><td>Basic COCOMO 81 &mdash; Organic</td><td class="num">0.880</td><td class="num">2.10</td><td class="num">319.0</td><td class="num">3.31</td><td class="num">0.63</td><td class="num"><strong>$23,609</strong></td><td class="num"><strong>20,06,733</strong></td></tr>
+          <tr><td>Basic COCOMO 81 &mdash; Semi-Detached</td><td class="num">0.880</td><td class="num">2.60</td><td class="num">395.2</td><td class="num">3.49</td><td class="num">0.74</td><td class="num"><strong>$29,248</strong></td><td class="num"><strong>24,86,070</strong></td></tr>
+          <tr><td>COCOMO II.2000 &mdash; Nominal</td><td class="num">0.880</td><td class="num">2.55</td><td class="num">388.3</td><td class="num">4.94</td><td class="num">0.52</td><td class="num"><strong>$28,737</strong></td><td class="num"><strong>24,42,679</strong></td></tr>
+          <tr><td>COCOMO II.2000 &mdash; Classical Calibrated</td><td class="num">0.880</td><td class="num">1.21</td><td class="num">183.4</td><td class="num">3.90</td><td class="num">0.31</td><td class="num"><strong>$13,573</strong></td><td class="num"><strong>11,53,677</strong></td></tr>
+          <tr class="highlight"><td>COCOMO II.2000 &mdash; AI-Tools Calibrated</td><td class="num">0.880</td><td class="num">0.54</td><td class="num">82.5</td><td class="num">3.02</td><td class="num">0.18</td><td class="num"><strong>$6,104</strong></td><td class="num"><strong>5,18,825</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+<!-- BEGIN_BRAIN_DATA_ADDENDUM_HTML -->
+<section id="brain-data-addendum" class="card" style="max-width:1060px;margin:1.25rem auto;padding:1.25rem;border:1px solid rgba(128,128,128,0.28);border-radius:12px;">
+  <h2 style="margin-top:0;">Antigravity Brain Data &amp; AI Session Telemetry</h2>
+  <p class="sub">Measured from <code>.gemini/antigravity-cli/brain</code> across <strong>2</strong> session(s) for <a href="https://github.com/cyberia-org/chemquest-durgapur" target="_blank" rel="noopener"><code>cyberia-org/chemquest-durgapur</code></a> (562 KB on GitHub).</p>
+  <div class="table-wrap" style="overflow-x:auto;">
+    <table style="width:100%;border-collapse:collapse;">
+      <thead><tr><th>Metric</th><th class="num" style="text-align:right;">Value</th></tr></thead>
+      <tbody>
+        <tr><td>Deduplicated Brain Data</td><td class="num" style="text-align:right;"><strong>0.73 MB</strong> (743.9 KB)</td></tr>
+        <tr><td>Raw Brain On-Disk Footprint</td><td class="num" style="text-align:right;">0.94 MB</td></tr>
+        <tr><td>Estimated AI Tokens (<code>chars / 4</code>)</td><td class="num" style="text-align:right;"><strong>10,820</strong></td></tr>
+        <tr><td>Recorded Tool Calls</td><td class="num" style="text-align:right;">0</td></tr>
+        <tr><td>Brain Density (<code>KB / Code SLOC</code>)</td><td class="num" style="text-align:right;">0.88 KB/SLOC</td></tr>
+        <tr><td>COCOMO II.2000 AI-Tools Calibrated Cost</td><td class="num" style="text-align:right;"><strong>$5,805</strong> (4,93,403 INR)</td></tr>
+        <tr class="highlight"><td>Brain-Weighted Pro LLM Allocation (0.85%)</td><td class="num" style="text-align:right;"><strong>$3</strong> (256 INR)</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+<!-- END_BRAIN_DATA_ADDENDUM_HTML -->
+</body>
+</html>

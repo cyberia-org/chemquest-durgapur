@@ -1,0 +1,17 @@
+{
+  "name": "chemquest-wasm",
+  "type": "module",
+  "description": "WebAssembly bindings for Chemquest Durgapur landing page",
+  "version": "0.1.0",
+  "license": "MIT",
+  "files": [
+    "chemquest_wasm_bg.wasm",
+    "chemquest_wasm.js",
+    "chemquest_wasm.d.ts"
+  ],
+  "main": "chemquest_wasm.js",
+  "types": "chemquest_wasm.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}
